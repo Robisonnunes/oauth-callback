@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Auth Callback</title></head>
+<body>
+<h3>Copy this code and paste in terminal:</h3>
+<pre id="code" style="font-size:1.4em; background:#f0f0f0; padding:12px"></pre>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  document.getElementById('code').textContent = params.get('code') || 'Code not found';
+</script>
+</body>
+</html>
